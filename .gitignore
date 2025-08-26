@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+dist/
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# BMAD artifacts
+docs/kb/c4kb.xml
